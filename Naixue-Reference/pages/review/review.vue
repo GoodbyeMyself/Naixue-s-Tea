@@ -117,7 +117,7 @@
 			background-color: $bg-color;
 			padding: 30rpx;
 			font-size: $font-size-sm;
-			color: $font-size-base;
+			color: $text-color-base;
 		}
 	}
 </style>

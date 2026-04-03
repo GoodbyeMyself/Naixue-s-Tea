@@ -68,7 +68,7 @@
 				border-radius: 8rpx;
 				padding: 30rpx 40rpx;
 				height: 320rpx;
-				color: $font-size-base;
+				color: $text-color-base;
 			}
 			
 			.tips {

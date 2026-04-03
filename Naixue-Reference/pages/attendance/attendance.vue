@@ -170,7 +170,7 @@
 		}
 	}
 	
-	/deep/.uni-calendar {
+	::v-deep .uni-calendar {
 		margin-bottom: 30rpx;
 		border-radius: 8rpx;
 		box-shadow: 0 0 20rpx rgba($color: #000000, $alpha: 0.1);

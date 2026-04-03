@@ -66,7 +66,7 @@
 		}
 	}
 	
-	/deep/.tui-list-cell:after{
+	::v-deep .tui-list-cell:after {
 		transform: scaleY(0.8);
 	}
 </style>
